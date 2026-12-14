@@ -16,6 +16,7 @@
       <nav class="topbar-nav" aria-label="页面导航">
         <a href="#about">简介</a>
         <a href="#research">研究</a>
+        <a href="#projects">项目</a>
         <!-- 暂无内容，后续解除注释即可恢复对应导航
         <a href="#publications">论文</a>
         <a href="#teaching">教学</a>
@@ -116,6 +117,47 @@
               关注智能体运行环境与评测框架（harness）的搭建，探索如何可靠地评测与迭代智能体能力。
             </p>
           </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- 项目 -->
+    <section class="section" id="projects" aria-labelledby="projectsTitle">
+      <h2 class="section-title" id="projectsTitle"><span class="en-label">Projects</span>项目</h2>
+      <div class="project-list">
+        <article class="project">
+          <div class="project-head">
+            <h3>LLM Canvas</h3>
+            <span class="project-badge">GitHub 私有仓库</span>
+          </div>
+          <p class="project-sub">图形化 LLM 聊天与工作流框架</p>
+          <p class="project-desc">
+            包含 DSL 契约、DAG 执行引擎、多厂商模型网关与本地密钥边车代理，支持 MCP 工具管理与启用、
+            联网搜索（抓取、渲染与深度搜索）以及 Windows WPF 桌面启动器与托盘控制。
+          </p>
+          <ul class="project-tags">
+            <li>Python</li>
+            <li>React / TypeScript</li>
+            <li>C# / .NET</li>
+            <li>MCP</li>
+          </ul>
+        </article>
+        <article class="project">
+          <div class="project-head">
+            <h3>Music Recommendation Based on ViT</h3>
+            <span class="project-badge">GitHub 私有仓库</span>
+          </div>
+          <p class="project-sub">基于 Vision Transformer 的音乐流派分类与推荐</p>
+          <p class="project-desc">
+            将音频转换为梅尔频谱图并微调 ViT 进行流派分类，结合偏好打分器把流派概率映射为用户评分（0–100），
+            附带支持上传 MP3 试听的本地 Web 演示。
+          </p>
+          <ul class="project-tags">
+            <li>Vision Transformer</li>
+            <li>PyTorch</li>
+            <li>librosa</li>
+            <li>Jupyter Notebook</li>
+          </ul>
         </article>
       </div>
     </section>

@@ -345,6 +345,62 @@ ul, ol, dl { list-style: none; }
   text-align: justify;
 }
 
+/* ============ 项目 ============ */
+.project-list {
+  border-top: 1px solid var(--line);
+}
+.project {
+  padding: 22px 0;
+  border-bottom: 1px solid var(--line);
+}
+.project-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+}
+.project-head h3 {
+  font-family: var(--font-serif);
+  font-size: 1.18rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+}
+.project-badge {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+  color: var(--ink-faint);
+  padding: 2px 9px;
+  border: 1px solid var(--line);
+  border-radius: 3px;
+}
+.project-sub {
+  margin-top: 4px;
+  font-size: 14px;
+  color: var(--accent);
+}
+.project-desc {
+  margin-top: 8px;
+  font-size: 14.5px;
+  color: var(--ink-soft);
+  text-align: justify;
+}
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-top: 14px;
+}
+.project-tags li {
+  padding: 3px 12px;
+  font-size: 13px;
+  color: var(--ink-soft);
+  background: var(--paper-warm);
+  border: 1px solid var(--line);
+  border-radius: 3px;
+}
+
 /* ============ 论文列表 ============ */
 .pub-list { display: grid; gap: 24px; counter-reset: pub; }
 .pub {
