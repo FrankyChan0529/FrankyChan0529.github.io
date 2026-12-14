@@ -3,10 +3,10 @@
   --paper: #fbfaf7;
   --paper-warm: #f4f1ea;
   --ink: #1c1b19;
-  --ink-soft: #5c5850;
-  --ink-faint: #8d887d;
-  --line: #e2ded3;
-  --line-strong: #c9c3b4;
+  --ink-soft: #55514a;
+  --ink-faint: #6f6a60;
+  --line: #ded9cd;
+  --line-strong: #c2bbaa;
   --accent: #6e4a7e;       /* 深紫，呼应港中大紫与金 */
   --accent-soft: #f1ebf3;
   --link: #1f4e79;
@@ -33,7 +33,7 @@ body {
   color: var(--ink);
   font-family: var(--font-sans);
   font-size: 16px;
-  line-height: 1.85;
+  line-height: 1.8;
   -webkit-font-smoothing: antialiased;
 }
 
@@ -117,28 +117,28 @@ ul, ol, dl { list-style: none; }
   align-items: center;
 }
 .hero-affil-top {
-  font-size: 13px;
-  letter-spacing: 0.14em;
+  font-size: 12.5px;
+  letter-spacing: 0.06em;
   color: var(--accent);
-  margin-bottom: 14px;
+  margin-bottom: 12px;
 }
 .hero-name {
   font-family: var(--font-serif);
-  font-size: clamp(2.4rem, 6vw, 3.6rem);
+  font-size: clamp(2.4rem, 6vw, 3.4rem);
   font-weight: 700;
   line-height: 1.15;
-  letter-spacing: 0.04em;
+  letter-spacing: 0.03em;
 }
 .hero-name-en {
   font-family: var(--font-serif);
-  font-size: clamp(1.05rem, 2vw, 1.3rem);
+  font-size: clamp(1.05rem, 2vw, 1.25rem);
   font-style: italic;
   color: var(--ink-soft);
   margin-top: 6px;
 }
 .hero-title {
   margin-top: 18px;
-  font-size: 1.05rem;
+  font-size: 1rem;
   font-weight: 600;
   letter-spacing: 0.02em;
 }
@@ -154,7 +154,7 @@ ul, ol, dl { list-style: none; }
   display: flex;
   flex-wrap: wrap;
   gap: 6px 0;
-  margin-top: 22px;
+  margin-top: 20px;
   font-size: 14px;
 }
 .hero-links li {
@@ -175,25 +175,25 @@ ul, ol, dl { list-style: none; }
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 10px;
+  gap: 14px;
   background:
-    repeating-linear-gradient(135deg, transparent 0 14px, rgba(110, 74, 126, 0.04) 14px 28px),
+    radial-gradient(120% 90% at 82% 8%, rgba(110, 74, 126, 0.1), transparent 60%),
     var(--paper-warm);
   border: 1px solid var(--line-strong);
-  outline: 1px solid var(--line);
-  outline-offset: 5px;
-  color: var(--ink-faint);
+  box-shadow: 10px 10px 0 rgba(110, 74, 126, 0.06);
 }
-.portrait-placeholder span {
+.portrait-placeholder .monogram {
   font-family: var(--font-serif);
-  font-size: 1.4rem;
-  letter-spacing: 0.3em;
+  font-size: 4.2rem;
+  font-weight: 700;
+  line-height: 1;
   color: var(--accent);
 }
 .portrait-placeholder small {
-  font-size: 11px;
-  line-height: 1.7;
-  letter-spacing: 0.04em;
+  font-family: var(--font-serif);
+  font-size: 10.5px;
+  letter-spacing: 0.24em;
+  color: var(--ink-faint);
 }
 .portrait img {
   display: block;
@@ -218,35 +218,44 @@ ul, ol, dl { list-style: none; }
 
 /* ============ 通用区块 ============ */
 .section {
+  position: relative;
   max-width: var(--maxw);
   margin: 0 auto;
-  padding: clamp(40px, 6vw, 64px) var(--pad);
-  border-bottom: 1px solid var(--line);
+  padding: clamp(42px, 6vw, 58px) var(--pad);
 }
-.section:last-of-type { border-bottom: 0; }
+.section:not(:last-of-type)::after {
+  content: "";
+  position: absolute;
+  left: var(--pad);
+  right: var(--pad);
+  bottom: 0;
+  height: 1px;
+  background: var(--line);
+}
 
 .section-title {
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
-  gap: 10px;
+  display: block;
   font-family: var(--font-serif);
-  font-size: clamp(1.35rem, 2.6vw, 1.65rem);
+  font-size: clamp(1.35rem, 2.6vw, 1.55rem);
   font-weight: 700;
-  letter-spacing: 0.05em;
-  margin-bottom: 24px;
+  line-height: 1.3;
+  letter-spacing: 0.03em;
+  margin-bottom: 26px;
 }
 .section-title .en-label {
-  font-family: var(--font-serif);
-  font-size: 0.72em;
+  display: block;
+  margin-bottom: 5px;
+  font-family: var(--font-mono);
+  font-size: 11px;
   font-weight: 400;
-  font-style: italic;
-  letter-spacing: 0.04em;
+  line-height: 1.4;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
   color: var(--accent);
 }
-.section-title-sub { margin-top: 44px; }
+.section-title-sub { margin-top: 40px; }
 .scholar-link {
-  margin-left: auto;
+  margin-left: 12px;
   font-family: var(--font-sans);
   font-size: 13px;
   font-weight: 400;
@@ -258,35 +267,35 @@ ul, ol, dl { list-style: none; }
   color: var(--ink-faint);
 }
 
+.prose { max-width: 680px; }
 .prose p {
   margin-bottom: 14px;
   color: var(--ink-soft);
-  text-align: justify;
 }
 .prose p:last-child { margin-bottom: 0; }
 
 .sub-title {
-  font-size: 13px;
+  font-size: 12.5px;
   font-weight: 600;
-  letter-spacing: 0.14em;
+  letter-spacing: 0.08em;
   color: var(--ink);
-  margin-bottom: 14px;
+  margin-bottom: 12px;
   padding-bottom: 8px;
   border-bottom: 1px solid var(--line);
 }
 
 .info-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: clamp(24px, 4vw, 48px);
-  margin-top: 34px;
+  grid-template-columns: minmax(0, 1.4fr) minmax(0, 1fr);
+  gap: clamp(24px, 4vw, 44px);
+  margin-top: 32px;
 }
 .info-grid-plain { margin-top: 0; }
 
 /* 教育经历 */
 .timeline li {
   display: grid;
-  grid-template-columns: 108px minmax(0, 1fr);
+  grid-template-columns: 44px minmax(0, 1fr);
   gap: 12px;
   padding: 7px 0;
   font-size: 14.5px;
@@ -315,7 +324,7 @@ ul, ol, dl { list-style: none; }
 }
 
 /* ============ 研究方向 ============ */
-.research-list { display: grid; gap: 26px; }
+.research-list { display: grid; gap: 24px; }
 .research-item {
   display: grid;
   grid-template-columns: 44px minmax(0, 1fr);
@@ -340,65 +349,82 @@ ul, ol, dl { list-style: none; }
   margin-left: 6px;
 }
 .research-item p {
+  max-width: 640px;
   font-size: 14.5px;
   color: var(--ink-soft);
-  text-align: justify;
 }
 
 /* ============ 项目 ============ */
 .project-list {
-  border-top: 1px solid var(--line);
+  display: grid;
+  gap: 16px;
+  counter-reset: proj;
 }
 .project {
-  padding: 22px 0;
-  border-bottom: 1px solid var(--line);
-}
-.project-head {
-  display: flex;
-  align-items: baseline;
-  justify-content: space-between;
-  flex-wrap: wrap;
-  gap: 8px 16px;
+  counter-increment: proj;
+  padding: clamp(20px, 3vw, 26px) clamp(20px, 3vw, 28px);
+  background: var(--paper-warm);
+  border: 1px solid var(--line);
+  border-radius: 6px;
 }
 .project-head h3 {
+  display: flex;
+  align-items: baseline;
+  gap: 12px;
   font-family: var(--font-serif);
-  font-size: 1.18rem;
+  font-size: 1.15rem;
   font-weight: 700;
+  line-height: 1.4;
   letter-spacing: 0.02em;
+}
+.project-head h3::before {
+  content: counter(proj, decimal-leading-zero);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 400;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+  flex-shrink: 0;
+}
+.project-sub {
+  display: block;
+  margin-top: 2px;
+  padding-left: 25px;
+  font-size: 13.5px;
+  color: var(--accent);
+}
+.project-desc {
+  margin-top: 10px;
+  font-size: 14.5px;
+  color: var(--ink-soft);
+}
+.project-foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 10px 16px;
+  margin-top: 16px;
+}
+.project-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 7px;
+}
+.project-tags li {
+  padding: 2px 11px;
+  font-size: 12.5px;
+  color: var(--ink-soft);
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 3px;
 }
 .project-badge {
   font-family: var(--font-mono);
   font-size: 11px;
   letter-spacing: 0.04em;
   color: var(--ink-faint);
-  padding: 2px 9px;
-  border: 1px solid var(--line);
-  border-radius: 3px;
-}
-.project-sub {
-  margin-top: 4px;
-  font-size: 14px;
-  color: var(--accent);
-}
-.project-desc {
-  margin-top: 8px;
-  font-size: 14.5px;
-  color: var(--ink-soft);
-  text-align: justify;
-}
-.project-tags {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 14px;
-}
-.project-tags li {
-  padding: 3px 12px;
-  font-size: 13px;
-  color: var(--ink-soft);
-  background: var(--paper-warm);
-  border: 1px solid var(--line);
-  border-radius: 3px;
+  white-space: nowrap;
 }
 
 /* ============ 论文列表 ============ */
@@ -516,7 +542,7 @@ ul, ol, dl { list-style: none; }
 }
 .contact-list dt {
   font-size: 13px;
-  letter-spacing: 0.1em;
+  letter-spacing: 0.06em;
   color: var(--ink-faint);
 }
 .contact-list dd { color: var(--ink-soft); }
@@ -525,7 +551,6 @@ ul, ol, dl { list-style: none; }
 .footer {
   border-top: 1px solid var(--line);
   background: var(--paper-warm);
-  margin-top: 24px;
 }
 .footer-inner {
   max-width: var(--maxw);
@@ -545,28 +570,33 @@ ul, ol, dl { list-style: none; }
   .topbar-nav a { font-size: 13px; }
   .hero {
     grid-template-columns: 1fr;
-    gap: 28px;
+    gap: 24px;
   }
   .portrait {
-    order: -1;
-    width: 132px;
+    width: 116px;
     text-align: left;
   }
-  .portrait figcaption { text-align: left; }
-  .info-grid { grid-template-columns: 1fr; gap: 28px; }
-  .timeline li,
+  .portrait-placeholder .monogram { font-size: 2.9rem; }
+  .portrait-placeholder small { font-size: 9px; letter-spacing: 0.16em; }
+  .info-grid { grid-template-columns: 1fr; gap: 26px; }
   .course-list li,
-  .contact-list > div { grid-template-columns: 1fr; gap: 4px; }
+  .contact-list > div { grid-template-columns: 72px minmax(0, 1fr); gap: 12px; }
   .pub-links { margin-left: 0; display: flex; margin-top: 4px; }
   .scholar-link { margin-left: 0; }
 }
 
 @media (max-width: 520px) {
-  .topbar-inner { flex-direction: column; align-items: flex-start; gap: 4px; padding-top: 10px; padding-bottom: 10px; }
-  .topbar-nav { gap: 16px; }
-  html { scroll-padding-top: 92px; }
+  .topbar-inner { gap: 12px; padding-top: 8px; padding-bottom: 8px; }
+  .topbar-name { font-size: 15px; }
+  .topbar-nav { gap: 14px; }
+  .topbar-nav a { padding: 10px 0; font-size: 13px; }
+  html { scroll-padding-top: 62px; }
+  .hero { padding-top: 40px; }
   .hero-name { font-size: 2.2rem; }
-  .research-item { grid-template-columns: 32px minmax(0, 1fr); gap: 10px; }
+  .research-item { grid-template-columns: 28px minmax(0, 1fr); gap: 8px; }
+  .course-list li,
+  .contact-list > div { grid-template-columns: 1fr; gap: 4px; padding-top: 10px; padding-bottom: 10px; }
+  .project-foot { align-items: flex-start; }
   .pub { padding-left: 26px; }
 }
 

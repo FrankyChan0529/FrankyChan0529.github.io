@@ -39,8 +39,7 @@ git push
 
 | 关键词 | 说明 |
 | --- | --- |
-| `avatar.jpg` | 把照片放到同目录，并将 `.portrait-placeholder` 替换为 `<img src="avatar.jpg" alt="陈凡琦的照片">` |
-| `YYYY — YYYY` | 教育背景年份（当前显示「在读」） |
+| `avatar.jpg` | 把照片放到同目录，并将 `figure.portrait` 内的 `.portrait-placeholder` 替换为 `<img src="avatar.jpg" alt="陈凡琦的照片">` |
 | 论文 / 教学 / 荣誉 | 解除对应 HTML 注释并替换示例内容 |
 | 外部链接 `#` | Google Scholar、ORCID、CV 等 |
 

@@ -34,9 +34,6 @@
         <h1 class="hero-name" id="nameTitle">陈凡琦</h1>
         <p class="hero-name-en">Franky Chan</p>
         <p class="hero-title">本科生 <span class="sep">|</span> <span class="en">Undergraduate Student</span></p>
-        <p class="hero-affil">
-          School of Data Science, The Chinese University of Hong Kong, Shenzhen
-        </p>
         <p class="hero-affil">数据科学与大数据技术（DSBDT）</p>
         <ul class="hero-links" aria-label="快速链接">
           <li><a href="mailto:fanqichen@link.cuhk.edu.cn">fanqichen@link.cuhk.edu.cn</a></li>
@@ -50,11 +47,10 @@
       </div>
       <figure class="portrait">
         <!-- 将下方 div 替换为 <img src="avatar.jpg" alt="陈凡琦的照片"> 即可 -->
-        <div class="portrait-placeholder" aria-label="照片占位">
-          <span>PHOTO</span>
-          <small>把你的照片保存为 avatar.jpg<br>并替换此处</small>
+        <div class="portrait-placeholder" role="img" aria-label="照片占位">
+          <span class="monogram">陈</span>
+          <small>FRANKY CHAN</small>
         </div>
-        <figcaption>照片占位</figcaption>
       </figure>
     </section>
 
@@ -82,7 +78,7 @@
           <ul class="timeline">
             <li>
               <span class="time">在读</span>
-              <span>本科 · 香港中文大学（深圳） · 数据科学与大数据技术（DSBDT）</span>
+              <span>本科 · 数据科学与大数据技术（DSBDT）</span>
             </li>
           </ul>
         </div>
@@ -128,36 +124,40 @@
         <article class="project">
           <div class="project-head">
             <h3>LLM Canvas</h3>
-            <span class="project-badge">GitHub 私有仓库</span>
+            <span class="project-sub">图形化 LLM 聊天与工作流框架</span>
           </div>
-          <p class="project-sub">图形化 LLM 聊天与工作流框架</p>
           <p class="project-desc">
             包含 DSL 契约、DAG 执行引擎、多厂商模型网关与本地密钥边车代理，支持 MCP 工具管理与启用、
             联网搜索（抓取、渲染与深度搜索）以及 Windows WPF 桌面启动器与托盘控制。
           </p>
-          <ul class="project-tags">
-            <li>Python</li>
-            <li>React / TypeScript</li>
-            <li>C# / .NET</li>
-            <li>MCP</li>
-          </ul>
+          <div class="project-foot">
+            <ul class="project-tags">
+              <li>Python</li>
+              <li>React / TypeScript</li>
+              <li>C# / .NET</li>
+              <li>MCP</li>
+            </ul>
+            <span class="project-badge">GitHub 私有仓库</span>
+          </div>
         </article>
         <article class="project">
           <div class="project-head">
             <h3>Music Recommendation Based on ViT</h3>
-            <span class="project-badge">GitHub 私有仓库</span>
+            <span class="project-sub">基于 Vision Transformer 的音乐流派分类与推荐</span>
           </div>
-          <p class="project-sub">基于 Vision Transformer 的音乐流派分类与推荐</p>
           <p class="project-desc">
             将音频转换为梅尔频谱图并微调 ViT 进行流派分类，结合偏好打分器把流派概率映射为用户评分（0–100），
             附带支持上传 MP3 试听的本地 Web 演示。
           </p>
-          <ul class="project-tags">
-            <li>Vision Transformer</li>
-            <li>PyTorch</li>
-            <li>librosa</li>
-            <li>Jupyter Notebook</li>
-          </ul>
+          <div class="project-foot">
+            <ul class="project-tags">
+              <li>Vision Transformer</li>
+              <li>PyTorch</li>
+              <li>librosa</li>
+              <li>Jupyter Notebook</li>
+            </ul>
+            <span class="project-badge">GitHub 私有仓库</span>
+          </div>
         </article>
       </div>
     </section>
@@ -273,8 +273,8 @@
 
   <footer class="footer">
     <div class="footer-inner">
-      <span>© <span id="year">2026</span> 陈凡琦 Franky Chan · 香港中文大学（深圳）数据科学学院</span>
-      <span>Last updated: 2026-12 · Hosted on GitHub Pages</span>
+      <span>© <span id="year">2026</span> 陈凡琦 Franky Chan</span>
+      <span>Last updated: 2026-12 · GitHub Pages</span>
     </div>
   </footer>
 
