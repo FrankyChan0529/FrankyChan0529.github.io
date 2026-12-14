@@ -1,46 +1,45 @@
-# 学术个人主页（GitHub Pages）
+# 陈凡琦 Franky Chan — 学术个人主页
 
-参考香港中文大学（深圳）数据科学学院（SDS）/ 人工智能学院（SAI）教授个人主页风格的纯静态学术主页，无构建依赖，修改 HTML/CSS 后推送即可生效。
+香港中文大学（深圳）数据科学学院 DSBDT 专业本科生的个人主页，纯静态站点，无构建依赖，托管于 GitHub Pages。
+
+- 仓库：<https://github.com/FrankyChan0529/FrankyChan0529.github.io>
+- 在线地址：<https://frankychan0529.github.io/>
 
 ## 页面结构
 
-- 顶部信息：姓名、职称、所属单位、邮箱与常用链接、照片占位
-- 个人简介：简介段落、教育背景、研究兴趣
-- 研究方向：三个研究方向占位（标题 + 说明）
-- 论文发表：编号论文列表，作者加粗本人，含 PDF / Code / BibTeX 链接
-- 教学：课程列表、招生信息、荣誉与服务
-- 联系方式：邮箱、办公室、地址、外部链接
+- 顶部信息：姓名、身份（本科生）、所属院系、邮箱与 GitHub 链接、照片占位
+- 个人简介：简介、教育背景、研究兴趣
+- 研究方向：AI Agent、Harness
+- 联系方式：邮箱、GitHub
 
-## 部署步骤
+以下板块当前暂无内容，已在 `index.html` 中用 HTML 注释隐藏，后续补充时解除注释即可恢复：
 
-1. 在 GitHub 新建仓库，命名为 `你的用户名.github.io`。
-2. 将本目录所有文件推送到 `main` 分支：
+- 论文发表 `#publications`
+- 教学与招生 `#teaching`
+- 荣誉与服务 `#awardsTitle`
+- 外部链接（Google Scholar / ORCID / CV）
+- 办公室与地址
 
-   ```bash
-   git init
-   git add .
-   git commit -m "init: academic homepage"
-   git branch -M main
-   git remote add origin https://github.com/你的用户名/你的用户名.github.io.git
-   git push -u origin main
-   ```
+## 更新与发布
 
-3. 仓库 **Settings → Pages**，Source 选 `Deploy from a branch`，Branch 选 `main` / `(root)`，保存。
-4. 访问 `https://你的用户名.github.io`。
+修改后在项目目录执行：
 
-## 需要替换的占位内容
+```bash
+git add -A
+git commit -m "..."
+git push
+```
+
+推送后 GitHub Pages 会自动重新构建。
+
+## 待补充占位
 
 | 关键词 | 说明 |
 | --- | --- |
-| `你的名字` / `Your Name` | 姓名 |
-| `助理教授` / `Assistant Professor` | 职称或身份（学生可改为博士研究生等） |
-| `数据科学学院` / `School of Data Science` | 所属院系 |
-| `yourname@cuhk.edu.cn` | 邮箱 |
-| `道远楼 XXXX 室` | 办公室 |
-| 教育背景、研究方向、论文列表 | 按真实经历替换（当前为示例占位） |
-| 课程列表、招生信息、荣誉与服务 | 按真实情况替换 |
-| `yourname` / `#` 链接 | GitHub、Google Scholar、ORCID、CV、论文 PDF 等 |
-| `avatar.jpg` | 把照片保存到同目录，并将 `.portrait-placeholder` 替换为 `<img>` |
+| `avatar.jpg` | 把照片放到同目录，并将 `.portrait-placeholder` 替换为 `<img src="avatar.jpg" alt="陈凡琦的照片">` |
+| `YYYY — YYYY` | 教育背景年份（当前显示「在读」） |
+| 论文 / 教学 / 荣誉 | 解除对应 HTML 注释并替换示例内容 |
+| 外部链接 `#` | Google Scholar、ORCID、CV 等 |
 
 ## 文件说明
 
