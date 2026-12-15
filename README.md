@@ -10,7 +10,8 @@
 - 顶部信息：姓名、身份（本科生）、所属院系、邮箱与 GitHub 链接、照片占位
 - 个人简介：简介、教育背景、研究兴趣
 - 研究方向：AI Agent、Harness
-- 项目：根据 GitHub 仓库整理的两个私有项目
+- 项目：根据 GitHub 仓库整理的三个私有项目
+  - **LLM Arch Research** — 大语言模型创新架构研究工作区（48 周研究主线、前沿调研、跨学科知识库、实验与工具链）
   - **LLM Canvas** — 图形化 LLM 聊天与工作流框架（Python / React / TypeScript / C# / MCP）
   - **Music Recommendation Based on ViT** — 基于 ViT 的音乐流派分类与偏好推荐（PyTorch / librosa / Jupyter）
 - 联系方式：邮箱、GitHub
