@@ -10,10 +10,10 @@
 - 顶部信息：姓名、身份（本科生）、所属院系、邮箱与 GitHub 链接、照片占位
 - 个人简介：简介、教育背景、研究兴趣
 - 研究方向：AI Agent、Harness
-- 项目：根据 GitHub 仓库整理的三个私有项目
-  - **LLM Arch Research** — 大语言模型创新架构研究工作区（48 周研究主线、前沿调研、跨学科知识库、实验与工具链）
-  - **LLM Canvas** — 图形化 LLM 聊天与工作流框架（Python / React / TypeScript / C# / MCP）
-  - **Music Recommendation Based on ViT** — 基于 ViT 的音乐流派分类与偏好推荐（PyTorch / librosa / Jupyter）
+- 项目：展示三项最新成果（与 git 提交无关）
+  - **LLM Arch Research** — 最新论文定性结论：槽位记忆准确率可由写入端碰撞/溢出统计预测，768 槽盲测 4/4 通过，价值在确定性寻址与可审计写入统计
+  - **LLM Canvas** — 产品功能：画布与 DAG 执行、五厂商网关与 10 个 MCP 工具、三档沙箱与审批门禁、Windows 桌面启动器
+  - **Music Recommendation Based on ViT** — 实验提升：验证集 top-1 从 46.5% 提升至 79.7%（+33.2pp），top-3 最高 94.1%
 - 联系方式：邮箱、GitHub
 
 以下板块当前暂无内容，已在 `index.html` 中用 HTML 注释隐藏，后续补充时解除注释即可恢复：

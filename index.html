@@ -124,18 +124,33 @@
         <article class="project">
           <div class="project-head">
             <h3>LLM Arch Research</h3>
-            <span class="project-sub">大语言模型创新架构研究工作区</span>
+            <span class="project-status">最新论文 · TMLR 投稿包</span>
           </div>
-          <p class="project-desc">
-            围绕大语言模型创新架构搭建的长期研究工作区，包含 48 周研究主线与阶段验收、前沿论文追踪与缺口分析、
-            7 个领域的跨学科知识库、实验记录与算力预算台账，以及文档校验、arXiv 追踪和中文镜像同步等工具链。
-          </p>
+          <p class="project-sub">大语言模型创新架构研究 · 可写槽位记忆</p>
+          <div class="project-result">
+            <p class="result-label">最新成果</p>
+            <ul class="result-list">
+              <li>
+                完成论文《Collision-Driven Accuracy Relations for a Writable Slot Memory in Byte-Level
+                Small Language Models》的 TMLR 格式投稿包与 arXiv 源码 / PDF。
+              </li>
+              <li>
+                核心定性结论：槽位记忆的检索准确率可由写入端统计提前预测——单槽读取
+                <strong>Acc ≈ 1 − p<sub>collide</sub></strong>（平均误差 0.021），二路组相联写入
+                <strong>Acc ≈ 1 − p<sub>overflow</sub> − 0.007</strong>（平均误差 0.010）。
+              </li>
+              <li>
+                768 槽预注册盲测 4/4 通过；与轻量可学习 KV 基线准确率相当（−0.4pp，CI ±2.5pp），
+                哈希槽位的价值在于<strong>确定性寻址、固定容量与可审计的写入统计</strong>，而非准确率优势。
+              </li>
+            </ul>
+          </div>
           <div class="project-foot">
             <ul class="project-tags">
-              <li>Research Workflow</li>
-              <li>Knowledge Base</li>
+              <li>Slot Memory</li>
+              <li>Byte-Level LM</li>
+              <li>TMLR Preprint</li>
               <li>Python</li>
-              <li>Markdown</li>
             </ul>
             <span class="project-badge">GitHub 私有仓库</span>
           </div>
@@ -143,12 +158,26 @@
         <article class="project">
           <div class="project-head">
             <h3>LLM Canvas</h3>
-            <span class="project-sub">图形化 LLM 聊天与工作流框架</span>
+            <span class="project-status">v0.1.0 · 核心功能完成</span>
           </div>
-          <p class="project-desc">
-            包含 DSL 契约、DAG 执行引擎、多厂商模型网关与本地密钥边车代理，支持 MCP 工具管理与启用、
-            联网搜索（抓取、渲染与深度搜索）以及 Windows WPF 桌面启动器与托盘控制。
-          </p>
+          <p class="project-sub">图形化 LLM 聊天与工作流框架</p>
+          <div class="project-result">
+            <p class="result-label">最新成果</p>
+            <ul class="result-list">
+              <li>
+                <strong>画布与执行链路</strong>：DSL 契约 + DAG 执行引擎，节点画布、分支对话、运行与设置页面，
+                支持 SSE 流式输出、token 与费用统计。
+              </li>
+              <li>
+                <strong>多厂商与 MCP 工具</strong>：接入 OpenAI / DeepSeek / 通义 / 智谱 / Kimi 五家网关；
+                内置 10 个 MCP 工具，覆盖联网搜索、文件读写、代码检查与命令执行。
+              </li>
+              <li>
+                <strong>安全与桌面交付</strong>：三档应用沙箱（sandbox / partial / open）与高风险工具审批门禁；
+                提供 Windows 桌面启动器、托盘控制、一键启动与 47 项前端测试。
+              </li>
+            </ul>
+          </div>
           <div class="project-foot">
             <ul class="project-tags">
               <li>Python</li>
@@ -162,18 +191,27 @@
         <article class="project">
           <div class="project-head">
             <h3>Music Recommendation Based on ViT</h3>
-            <span class="project-sub">基于 Vision Transformer 的音乐流派分类与推荐</span>
+            <span class="project-status">实验完成 · 2025-12</span>
           </div>
-          <p class="project-desc">
-            将音频转换为梅尔频谱图并微调 ViT 进行流派分类，结合偏好打分器把流派概率映射为用户评分（0–100），
-            附带支持上传 MP3 试听的本地 Web 演示。
-          </p>
+          <p class="project-sub">基于 Vision Transformer 的音乐流派分类与推荐</p>
+          <div class="project-result">
+            <p class="result-label">最新成果</p>
+            <ul class="result-list">
+              <li>
+                在 egtzan_plus 上微调 ViT，验证集 top-1 准确率从 46.5% 提升至 <strong>79.7%</strong>（+33.2pp），
+                top-3 最高达 <strong>94.1%</strong>。
+              </li>
+              <li>
+                结合偏好打分器将流派概率映射为 0–100 用户评分，并提供可上传 MP3 试听的本地 Web 演示。
+              </li>
+            </ul>
+          </div>
           <div class="project-foot">
             <ul class="project-tags">
               <li>Vision Transformer</li>
               <li>PyTorch</li>
               <li>librosa</li>
-              <li>Jupyter Notebook</li>
+              <li>Web Demo</li>
             </ul>
             <span class="project-badge">GitHub 私有仓库</span>
           </div>
