@@ -507,7 +507,6 @@ ul, ol, dl { list-style: none; }
 .callout p {
   font-size: 14.5px;
   color: var(--ink-soft);
-  text-align: justify;
 }
 
 .slim-list li {
