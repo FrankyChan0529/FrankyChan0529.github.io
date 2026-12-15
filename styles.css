@@ -353,6 +353,13 @@ ul, ol, dl { list-style: none; }
   font-size: 14.5px;
   color: var(--ink-soft);
 }
+.research-item .research-related {
+  margin-top: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.06em;
+  color: var(--accent);
+}
 
 /* ============ 项目 ============ */
 .project-list {

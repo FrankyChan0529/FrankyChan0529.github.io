@@ -8,8 +8,11 @@
 ## 页面结构
 
 - 顶部信息：姓名、身份（本科生）、所属院系、邮箱与 GitHub 链接、照片占位
-- 个人简介：简介、教育背景、研究兴趣
-- 研究方向：AI Agent、Harness
+- 个人简介：简介、教育背景、研究兴趣（大语言模型架构、可写记忆、AI Agent、Harness、多模态表示）
+- 研究方向（均由展示项目对应整理）：
+  - 大语言模型架构与可写记忆 → LLM Arch Research
+  - AI Agent 与 Harness → LLM Canvas
+  - 多模态表示学习 → Music Recommendation Based on ViT
 - 项目：展示三项最新成果（与 git 提交无关）
   - **LLM Arch Research** — 最新论文定性结论：槽位记忆准确率可由写入端碰撞/溢出统计预测，768 槽盲测 4/4 通过，价值在确定性寻址与可审计写入统计
   - **LLM Canvas** — 产品功能：画布与 DAG 执行、五厂商网关与 10 个 MCP 工具、三档沙箱与审批门禁、Windows 桌面启动器
